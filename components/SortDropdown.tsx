@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { SortOption } from '../types';
+import { SortOption } from '../types.ts';
 
 interface SortDropdownProps {
     sortOption: SortOption;
